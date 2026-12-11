@@ -24,4 +24,4 @@ Parking attendants view available and occupied slots and log vehicle check-ins a
 - [Letchejan,Larano] – Developer
 
 ## Live Link
-- [https://github.com/llwrnz420/final-project--letchejan---larano-.git]
+https://llwrnz420.github.io/final-project--letchejan---larano-/
