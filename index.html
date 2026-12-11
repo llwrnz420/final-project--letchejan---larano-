@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CDO Parking Management - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>CDO Parking Management</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="app.html">Dashboard</a> |
+      <a href="history.html">History</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="info-card">
+      <h2>Facility Overview</h2>
+      <p>Welcome to the digital parking logbook for Cagayan de Oro lot attendants and supervisors.</p>
+      <p id="home-stats" role="status">Loading slot availability...</p>
+      <a href="app.html" class="btn-link">Open Live Parking Dashboard</a>
+    </section>
+
+    <section class="info-card">
+      <h2>General Parking Rules &amp; Capacity</h2>
+      <ul>
+        <li><strong>Total Capacity:</strong> 4 designated vehicle slots (A1–A4).</li>
+        <li><strong>Check-In Policy:</strong> All incoming vehicles must have their plate number recorded upon entry.</li>
+        <li><strong>Check-Out Policy:</strong> Attendants must check out departing vehicles immediately to free the slot and log the timestamp.</li>
+        <li><strong>Operating Hours:</strong> 6:00 AM – 10:00 PM daily.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parking Management Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Parking Management Dashboard</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="app.html">Dashboard</a> |
+      <a href="history.html">History</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="checkin-form" novalidate>
+      <div>
+        <label for="slot-select">Select Available Slot:</label>
+        <select id="slot-select" name="slot"></select>
+      </div>
+      <div>
+        <label for="plate-input">Plate Number:</label>
+        <input type="text" id="plate-input" name="plate" placeholder="e.g. XYZ-789">
+      </div>
+      <button type="submit">Check In Vehicle</button>
+      <p id="form-error" class="error-msg" role="alert"></p>
+    </form>
+
+    <p id="status-message" role="status"></p>
+    <section id="parking-grid" aria-label="Parking Slots"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
